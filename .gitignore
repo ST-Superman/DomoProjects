@@ -1,0 +1,45 @@
+# Credentials and Secrets
+*.env
+*.key
+*credentials*
+*secrets*
+config/local.json
+
+# Domo-specific
+domo-config.json
+.domo/
+
+# System Files
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node modules (if using any JS/Node utilities)
+node_modules/
+package-lock.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
+temp/
+tmp/
+
+# Personal notes (optional)
+NOTES.md
+TODO.md
